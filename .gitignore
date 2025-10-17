@@ -1,0 +1,14 @@
+# Visual Studio files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.user
+*.tlog
+*.idb
+
+# Build folders
+x64/
+Debug/
+Release/
