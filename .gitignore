@@ -1,3 +1,4 @@
+# Visual Studio build files
 *.exe
 *.obj
 *.pdb
@@ -5,6 +6,9 @@
 *.log
 *.user
 *.tlog
+*.idb
+
+# Build folders
 x64/
 Debug/
 Release/
